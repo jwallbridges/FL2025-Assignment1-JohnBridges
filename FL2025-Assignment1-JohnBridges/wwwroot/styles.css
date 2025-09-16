@@ -1,0 +1,97 @@
+﻿:root {
+    --bg: #621B1B;
+    --fg: #e6e8ec;
+    --accent: #ff2d55;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.main {
+    min-height: 100%;
+    display: grid;
+    place-items: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.card {
+    width: min(900px, 95vw);
+    margin-inline: auto;
+}
+
+#Title {
+    margin: 0 0 0.25rem 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+    letter-spacing: 0.02em;
+}
+
+#Rating {
+    margin: 0 0 1.25rem 0;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+#CoverArt {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #111;
+    padding: 16px;
+    display: block;
+    margin: 0.5rem auto 1.25rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+#Summary {
+    max-width: 70ch;
+    margin: 0.75rem auto 1.25rem auto;
+    line-height: 1.6;
+}
+
+#Actors {
+    display: inline-block;
+    text-align: left;
+    margin: 0.5rem auto 1.5rem auto;
+    padding-left: 1.25rem;
+}
+
+    #Actors li {
+        margin: 0.25rem 0;
+    }
+
+a#IMDbLink {
+    display: inline-block;
+    color: var(--fg);
+    text-decoration: none;
+    border: 1px solid currentColor;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    transition: transform 120ms ease;
+}
+
+    a#IMDbLink:hover {
+        transform: translateY(-1px);
+    }
+
+.video {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 1.5rem auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    display: block;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+}
